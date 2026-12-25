@@ -1,0 +1,13 @@
+pandas==2.2.2
+python-dotenv==1.0.1
+pydantic==2.8.2
+rich==13.7.1
+numpy==1.26.4
+streamlit==1.37.1
+
+# Vector DB
+faiss-cpu==1.8.0.post1
+
+# OpenAI (fixed compatible versions)
+openai==1.40.2
+httpx==0.27.0
